@@ -1,0 +1,9 @@
+PASS dilute trace and difference, reciprocal law, inverse lamination and angular product
+PASS 90 rational transfer pencils and 63 independent inverse-laminate updates
+python-flint 0.9.0 precision 180
+M 6/5 c 2/5 x 49/100 previous [0.142841566300159 +/- 4.05e-16] new lower [0.598408946516887 +/- 3.21e-16] strict upper [0.623181815868685 +/- 5.96e-18] real gap [0.000937794917238 +/- 3.86e-17]
+M 2 c 2/5 x 9/20 previous [0.460810381210450 +/- 5.41e-18] new lower [0.580052710105876 +/- 3.14e-16] strict upper [0.686538758375514 +/- 1.84e-16] real gap [0.0194015815403 +/- 4.33e-14]
+M 5/4 c 12/25 x 49/100 previous [0.145686271839207 +/- 2.89e-16] new lower [0.517394246586250 +/- 4.08e-16] strict upper [0.554023307778362 +/- 3.80e-16] real gap [0.00137190109249 +/- 3.57e-16]
+M 3/2 c 19/50 x 12/25 previous [0.313814498712477 +/- 8.53e-17] new lower [0.612838275013887 +/- 4.98e-16] strict upper [0.668711604805221 +/- 5.20e-17] real gap [0.00406351382638 +/- 1.96e-15]
+M 1000001/1000000 c 2/5 x 49999999/100000000 previous [7.95774317572003e-7 +/- 1.02e-22] new lower [0.599999999999952 +/- 1.27e-16] strict upper [0.600000127323891 +/- 1.89e-16] real gap [5.09295563246e-15 +/- 3.52e-27]
+PASS five distinct nonunit susceptibilities crossing the local quartic threshold

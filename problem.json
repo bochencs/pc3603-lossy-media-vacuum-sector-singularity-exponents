@@ -1,0 +1,14 @@
+{
+  "id": "PC-003603",
+  "title": "Exact susceptibility-dependent upper bound on 2D electromagnetic field-singularity exponents",
+  "statement": "At fixed frequency consider the two-dimensional, nonmagnetic Maxwell problem with out-of-plane magnetic field H_z. In a fixed suspended design region the relative permittivity is either 1 or 1+χ, with Im χ>0. Hold the incident field and period fixed away from a diffraction threshold. At a singular feature define t by the leading algebraic blow-up |E| proportional to r^(−t) as the distance r to the feature tends to zero in a vacuum sector of nonzero opening. Determine the sharp supremum of attainable t as a function of χ over two-phase geometries with such a local exponent, allowing compound features as well as simple wedges. For one isolated feature the local quartic integral cut off at r=d is finite for t<1/2, logarithmic for t=1/2, and proportional to d^(2−4t) for t>1/2. The numerical sample-integral bounds motivate finding the sharp local exponent and its relation to attainable Raman enhancement.",
+  "sources": [
+    {
+      "title": "Sum-of-Squares Bounds on Surface-Enhanced Raman Scattering",
+      "venue": "Optica 12, 945-952 (2025)",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2502.09821",
+      "role": "posed"
+    }
+  ]
+}
